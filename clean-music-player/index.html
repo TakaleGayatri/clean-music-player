@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MyPersonal Music Player</title>
+  <link rel="preload" as="fetch" href="songs.json" crossorigin="anonymous">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>MyPersonal Music Player</h1>
+    <div class="search-wrap">
+      <input id="search" type="text" placeholder="Search songs..." aria-label="Search songs" />
+      <button id="voiceBtn" title="Voice Search"><img src="assets/icons/mic.svg" alt="mic"></button>
+    </div>
+    <div class="counters">
+      <span id="visitorCount" title="Visitor Counter"></span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="now-playing">
+      <img id="cover" class="cover" src="assets/img/album_01.svg" alt="Album cover" />
+      <div class="meta">
+        <h2 id="title">—</h2>
+        <p id="artist">—</p>
+        <div class="progress">
+          <span id="currentTime">0:00</span>
+          <input id="seek" type="range" min="0" max="100" value="0" step="1" aria-label="Seek bar" />
+          <span id="duration">0:00</span>
+        </div>
+        <div class="controls">
+          <button id="prevBtn" title="Previous"><img src="assets/icons/prev.svg" alt="prev"></button>
+          <button id="playPauseBtn" class="primary" title="Play/Pause"><img id="playPauseIcon" src="assets/icons/play.svg" alt="play"></button>
+          <button id="nextBtn" title="Next"><img src="assets/icons/next.svg" alt="next"></button>
+          <button id="shuffleBtn" title="Shuffle"><img src="assets/icons/shuffle.svg" alt="shuffle"></button>
+          <button id="repeatBtn" title="Repeat"><img src="assets/icons/repeat.svg" alt="repeat"></button>
+          <button id="favBtn" title="Toggle Favorite"><img src="assets/icons/heart.svg" alt="heart"></button>
+        </div>
+        <div class="volume">
+          <img src="assets/icons/volume.svg" alt="volume">
+          <input id="volume" type="range" min="0" max="1" step="0.01" value="1" aria-label="Volume control" />
+        </div>
+      </div>
+    </section>
+
+    <aside class="tabs">
+      <button class="tab active" data-tab="playlist"><img src="assets/icons/list.svg" alt="">Playlist</button>
+      <button class="tab" data-tab="favorites"><img src="assets/icons/heart.svg" alt="">Favorites</button>
+      <button class="tab" data-tab="recent"><img src="assets/icons/search.svg" alt="">Recently Played</button>
+    </aside>
+
+    <section class="lists">
+      <ul id="playlist" class="list active" aria-live="polite"></ul>
+      <ul id="favoritesList" class="list"></ul>
+      <ul id="recentList" class="list"></ul>
+    </section>
+  </main>
+
+  <footer class="note">
+    <p>Add your MP3s into <code>assets/audio/</code> and update <code>songs.json</code> paths if needed.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

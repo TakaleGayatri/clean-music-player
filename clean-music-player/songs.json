@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "title": "BAROOD WARGI",
+    "artist": "Unknown Artist",
+    "file": "assets/audio/track_01.mp3",
+    "cover": "assets/img/album_01.jpg",
+    "favorite": false
+  },
+  {
+    "id": 2,
+    "title": "Baithe Baithe",
+    "artist": "Unknown Artist",
+    "file": "assets/audio/track_02.mp3",
+    "cover": "assets/img/album_02.jpg",
+    "favorite": false
+  },
+  {
+    "id": 3,
+    "title": "2",
+    "artist": "Bhool Bhulaiyaa",
+    "file": "assets/audio/track_03.mp3",
+    "cover": "assets/img/album_03.jpg",
+    "favorite": false
+  },
+  {
+    "id": 4,
+    "title": "Bhool Bhulaiyaa",
+    "artist": "Unknown Artist",
+    "file": "assets/audio/track_04.mp3",
+    "cover": "assets/img/album_04.jpg",
+    "favorite": false
+  },
+  {
+    "id": 5,
+    "title": "Dhokha Song",
+    "artist": "Unknown Artist",
+    "file": "assets/audio/track_05.mp3",
+    "cover": "assets/img/album_05.jpg",
+    "favorite": false
+  },
+  {
+    "id": 6,
+    "title": "Ek Raat",
+    "artist": "Unknown Artist",
+    "file": "assets/audio/track_06.mp3",
+    "cover": "assets/img/album_06.jpg",
+    "favorite": false
+  },
+  {
+    "id": 7,
+    "title": "NEFFEX",
+    "artist": "Go!",
+    "file": "assets/audio/track_07.mp3",
+    "cover": "assets/img/album_07.svg",
+    "favorite": false
+  },
+  {
+    "id": 8,
+    "title": "Jingle Bell",
+    "artist": "Unknown Artist",
+    "file": "assets/audio/track_08.mp3",
+    "cover": "assets/img/album_08.jpg",
+    "favorite": false
+  },
+  {
+    "id": 9,
+    "title": "Meri Zindagi Hai Tu",
+    "artist": "Unknown Artist",
+    "file": "assets/audio/track_09.mp3",
+    "cover": "assets/img/album_09.jpg",
+    "favorite": false
+  },
+  {
+    "id": 10,
+    "title": "NAAGNI",
+    "artist": "Unknown Artist",
+    "file": "assets/audio/track_10.mp3",
+    "cover": "assets/img/album_10.jpg",
+    "favorite": false
+  },
+  {
+    "id": 11,
+    "title": "Naacho Naacho",
+    "artist": "Unknown Artist",
+    "file": "assets/audio/track_11.mp3",
+    "cover": "assets/img/album_11.jpg",
+    "favorite": false
+  },
+  {
+    "id": 12,
+    "title": "Yung Logos",
+    "artist": "No Doubt",
+    "file": "assets/audio/track_12.mp3",
+    "cover": "assets/img/album_12.svg",
+    "favorite": false
+  }
+]
